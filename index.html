@@ -11,7 +11,7 @@
     <link rel="icon" href="assets/icons/app-icon.png" />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body class="counter-site">
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Itadaki Task home">
         <img src="assets/icons/app-icon.png" alt="" />
@@ -24,36 +24,45 @@
         <span></span>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
-        <a href="#start">Getting Started</a>
-        <a href="#works">How It Works</a>
-        <a href="#create">Add A Task</a>
-        <a href="#screens">Screens</a>
+        <a href="#start">Menu</a>
+        <a href="#works">How it works</a>
+        
+        <a href="#screens">App tour</a>
         <a href="#duo">iPhone Duo</a>
         <a href="#premium">Premium</a>
         <a href="#faq">FAQ</a>
-        <a href="#support">Support</a>
+        <a href="#support">Support</a><a class="nav-download" href="https://apps.apple.com/us/app/itadaki-task/id6816896264">Download</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
       </nav>
     </header>
 
     <main id="top">
-      <section class="hero">
+      <section class="hero chef-hero" aria-labelledby="hero-title">
+        <div class="hero-scene"><img src="assets/chef-counter.webp" width="1672" height="941" alt="Your friendly robot sushi Chef welcomes you at a wooden sushi counter, offering a smiling salmon nigiri." fetchpriority="high"></div>
         <div class="hero-copy">
-          <p class="eyebrow">Official Website</p>
-          <h1>Turn your tasks into tiny sushi wins.</h1>
-          <p>
-            Itadaki Task is a cheerful to-do list where each finished task becomes sushi eaten at
-            the counter. This guide explains how the app works, what each screen means, and how to fix
-            common setup issues.
-          </p>
-          <div class="hero-actions" aria-label="Quick links">
-            <a class="button primary" href="#start">Learn the basics</a>
-            <a class="button secondary" href="#support">Contact support</a>
+          <p class="eyebrow"><span lang="ja">いただきます</span> · Welcome to my counter</p>
+          <h1 id="hero-title">One task.<br>One delicious<br><span>sushi win.</span></h1>
+          <p>I'm Chef! Bring me your to-dos, and let's turn the little things you finish into delicious little victories.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="https://apps.apple.com/us/app/itadaki-task/id6816896264">Download on the App Store</a>
+            <a class="button secondary" href="#start">Explore the menu</a>
           </div>
         </div>
-        <div class="hero-phone" aria-label="Itadaki Task profile screen preview">
-          <img src="assets/screenshots/my-profile.webp" alt="Itadaki Task profile screen with avatar and stats" />
+        <div class="counter-label"><span lang="ja">お待ちしております</span> <span>YOUR SEAT IS READY</span></div>
+      </section>
+      <section class="tasting" aria-labelledby="tasting-title">
+        <div class="tasting-copy">
+          <p class="eyebrow">A taste of Itadaki Task</p>
+          <h2 id="tasting-title">Your order is up!</h2>
+          <p>Give Chef a little practice. Complete a sample task to enjoy a sushi plate. This is a website demo, not your actual app data.</p>
+          <div class="tasting-tally" aria-live="polite"><strong id="tasting-count">0</strong> / 3 sushi eaten <span id="chef-encouragement">Ready when you are!</span></div>
+        </div>
+        <div class="order-tray">
+          <button type="button" class="order-ticket" data-sushi="salmon" aria-pressed="false"><span class="sushi-dish"><span class="nigiri salmon"><i></i></span></span><span class="ticket-copy"><b>Drink water</b><small>Salmon · sample order</small></span><span class="ticket-check" aria-hidden="true"></span></button>
+          <button type="button" class="order-ticket" data-sushi="tamago" aria-pressed="false"><span class="sushi-dish"><span class="nigiri tamago"><i></i></span></span><span class="ticket-copy"><b>Reply to email</b><small>Tamago · sample order</small></span><span class="ticket-check" aria-hidden="true"></span></button>
+          <button type="button" class="order-ticket" data-sushi="tuna" aria-pressed="false"><span class="sushi-dish"><span class="nigiri tuna"><i></i></span></span><span class="ticket-copy"><b>Take a little walk</b><small>Tuna · sample order</small></span><span class="ticket-check" aria-hidden="true"></span></button>
+          <button class="reset-tasting" type="button">Start a fresh plate</button>
         </div>
       </section>
 
@@ -245,7 +254,7 @@
 
       <section id="duo" class="section" aria-labelledby="duo-title">
         <div class="section-heading">
-          <p class="eyebrow">Coming soon in version 1.1</p>
+          <p class="eyebrow">Now serving · version 1.1</p>
           <h2 id="duo-title">Made for iPhone Duo</h2>
           <p>
             Open your iPhone Duo to see Chef on one side and your whole to-do list on the other. Sushi
@@ -278,36 +287,70 @@
             place to check how much you have done, how many tasks are left, and which rewards you
             have already earned.
           </p>
-          <div class="profile-stat-grid">
-            <article>
-              <h3>Avatar, name, and level</h3>
-              <p>Your avatar and customer name sit at the top with your current level and level progress.</p>
-            </article>
-            <article>
-              <h3>Sushi eaten today</h3>
-              <p>The top counter shows today's meal progress, such as 2 / 10 sushi eaten today.</p>
-            </article>
-            <article>
-              <h3>To Do</h3>
-              <p>The To Do panel shows how many tasks are still waiting for you.</p>
-            </article>
-            <article>
-              <h3>Lifetime sushi</h3>
-              <p>Total Sushi Eaten shows your lifetime task completions across the app.</p>
-            </article>
-            <article>
-              <h3>Badges earned</h3>
-              <p>The badge row previews unlocked achievements and shows progress out of 18 badges.</p>
-            </article>
-            <article>
-              <h3>Customers met</h3>
-              <p>The customer row previews collection characters and shows progress out of 13 customers.</p>
-            </article>
-            <article>
-              <h3>Chef alarm sounds</h3>
-              <p>Premium users can open Chef Alarm from Profile to preview and choose reminder sounds.</p>
-            </article>
+          <div class="express-station profile-express">
+            <div class="express-station-head">
+              <div class="express-station-sign"><span lang="ja">進捗特急</span><b> PROFILE EXPRESS</b></div>
+              <p>Tap a sushi car to learn about your progress.</p>
+            </div>
+            <div class="express-scroll profile-express-scroll" tabindex="0" aria-label="Profile Express sushi train">
+              <div class="profile-stat-grid profile-express-track" role="group" aria-label="Profile menu">
+                <div class="express-engine" aria-hidden="true"><svg viewBox="0 0 144 240" xmlns="http://www.w3.org/2000/svg" role="presentation">
+                  <defs>
+                    <linearGradient id="profile-engine-body" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fffdf2"/><stop offset=".56" stop-color="#fce4b6"/><stop offset="1" stop-color="#d8ab6f"/></linearGradient>
+                    <linearGradient id="profile-engine-glass" x2="0" y2="1"><stop stop-color="#5f8e98"/><stop offset="1" stop-color="#203842"/></linearGradient>
+                    <linearGradient id="profile-engine-stripe" x2="0" y2="1"><stop stop-color="#f97f51"/><stop offset="1" stop-color="#a63727"/></linearGradient>
+                  </defs>
+                  <path d="M140 31H97Q80 31 63 55L20 126Q4 152 3 170L3 186Q4 196 17 200L140 200Z" fill="url(#profile-engine-body)" stroke="#e8bf82" stroke-width="2.5"/>
+                  <path d="M140 111H47L20 151Q10 166 9 176H140Z" fill="url(#profile-engine-stripe)"/>
+                  <path d="M140 45H103Q89 45 76 65L53 104H140Z" fill="url(#profile-engine-glass)" stroke="#f8e4ba" stroke-width="3"/>
+                  <path d="M76 73 64 94h56" fill="none" stroke="#c0e6e6" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M25 158q-9 12-9 23" stroke="#fff4c7" stroke-width="7" stroke-linecap="round"/>
+                  <path d="M11 188H140" stroke="#7f3928" stroke-width="3"/>
+                  <circle cx="59" cy="206" r="10" fill="#231b18" stroke="#69605a" stroke-width="3"/><circle cx="115" cy="206" r="10" fill="#231b18" stroke="#69605a" stroke-width="3"/>
+                  <circle cx="99" cy="143" r="19" fill="#f9e1b4" stroke="#8b3522" stroke-width="2"/>
+                  <path d="M88 137q11-13 22 0L111 148q-12 5-24-1z" fill="#f28a49"/><path d="M88 141q10 4 22-1" fill="none" stroke="#ffdab0" stroke-width="2"/>
+                  <circle cx="94" cy="148" r="1.7" fill="#482719"/><circle cx="104" cy="148" r="1.7" fill="#482719"/><path d="M97 150q2 2 4 0" fill="none" stroke="#482719" stroke-width="1.5" stroke-linecap="round"/>
+                  <text x="100" y="175" fill="#fff2d6" text-anchor="middle" font-size="9" font-weight="900" font-family="sans-serif">ITADAKI</text>
+                </svg></div>
+              <button class="profile-sushi-button" type="button" data-profile-title="Avatar, name, and level" data-profile-copy="Your avatar and customer name sit at the top with your current level and level progress." aria-pressed="true" aria-controls="profile-sushi-explanation">
+                <span class="profile-sushi-plate" aria-hidden="true"><span class="profile-sushi-shape salmon"><span class="rice"></span><span class="topping"></span><span class="face"><i></i><i></i><b></b></span></span></span>
+                <span class="profile-sushi-label">Avatar & level</span>
+              </button>
+              <button class="profile-sushi-button" type="button" data-profile-title="Sushi eaten today" data-profile-copy="The top counter shows today&#x27;s meal progress, such as 2 / 10 sushi eaten today." aria-pressed="false" aria-controls="profile-sushi-explanation">
+                <span class="profile-sushi-plate" aria-hidden="true"><span class="profile-sushi-shape ikura"><span class="rice"></span><span class="topping"></span><span class="face"><i></i><i></i><b></b></span></span></span>
+                <span class="profile-sushi-label">Sushi today</span>
+              </button>
+              <button class="profile-sushi-button" type="button" data-profile-title="To Do" data-profile-copy="The To Do panel shows how many tasks are still waiting for you." aria-pressed="false" aria-controls="profile-sushi-explanation">
+                <span class="profile-sushi-plate" aria-hidden="true"><span class="profile-sushi-shape tamago"><span class="rice"></span><span class="topping"></span><span class="face"><i></i><i></i><b></b></span></span></span>
+                <span class="profile-sushi-label">To Do</span>
+              </button>
+              <button class="profile-sushi-button" type="button" data-profile-title="Lifetime sushi" data-profile-copy="Total Sushi Eaten shows your lifetime task completions across the app." aria-pressed="false" aria-controls="profile-sushi-explanation">
+                <span class="profile-sushi-plate" aria-hidden="true"><span class="profile-sushi-shape tuna"><span class="rice"></span><span class="topping"></span><span class="face"><i></i><i></i><b></b></span></span></span>
+                <span class="profile-sushi-label">Lifetime sushi</span>
+              </button>
+              <button class="profile-sushi-button" type="button" data-profile-title="Badges earned" data-profile-copy="The badge row previews unlocked achievements and shows progress out of 18 badges." aria-pressed="false" aria-controls="profile-sushi-explanation">
+                <span class="profile-sushi-plate" aria-hidden="true"><span class="profile-sushi-shape ebi"><span class="rice"></span><span class="topping"></span><span class="face"><i></i><i></i><b></b></span></span></span>
+                <span class="profile-sushi-label">Badges earned</span>
+              </button>
+              <button class="profile-sushi-button" type="button" data-profile-title="Customers met" data-profile-copy="The customer row previews collection characters and shows progress out of 13 customers." aria-pressed="false" aria-controls="profile-sushi-explanation">
+                <span class="profile-sushi-plate" aria-hidden="true"><span class="profile-sushi-shape maki"><span class="rice"></span><span class="topping"></span><span class="face"><i></i><i></i><b></b></span></span></span>
+                <span class="profile-sushi-label">Customers met</span>
+              </button>
+              <button class="profile-sushi-button" type="button" data-profile-title="Chef alarm sounds" data-profile-copy="Premium users can open Chef Alarm from Profile to preview and choose reminder sounds." aria-pressed="false" aria-controls="profile-sushi-explanation">
+                <span class="profile-sushi-plate" aria-hidden="true"><span class="profile-sushi-shape inari"><span class="rice"></span><span class="topping"></span><span class="face"><i></i><i></i><b></b></span></span></span>
+                <span class="profile-sushi-label">Chef alarms</span>
+              </button>
+              </div>
+            </div>
+            <div class="express-controls profile-express-controls" aria-label="Profile Train navigation"><button class="profile-express-back" type="button">Previous</button><span>Swipe to explore all seven cars.</span><button class="profile-express-next" type="button">Next</button></div>
           </div>
+          <div class="profile-sushi-explanation" id="profile-sushi-explanation" aria-live="polite" aria-atomic="true">
+            <h3>Avatar, name, and level</h3>
+            <p>Your avatar and customer name sit at the top with your current level and level progress.</p>
+          </div>
+          <noscript>
+            <ul><li><strong>Avatar, name, and level</strong>: Your avatar and customer name sit at the top with your current level and level progress.</li><li><strong>Sushi eaten today</strong>: The top counter shows today's meal progress, such as 2 / 10 sushi eaten today.</li><li><strong>To Do</strong>: The To Do panel shows how many tasks are still waiting for you.</li><li><strong>Lifetime sushi</strong>: Total Sushi Eaten shows your lifetime task completions across the app.</li><li><strong>Badges earned</strong>: The badge row previews unlocked achievements and shows progress out of 18 badges.</li><li><strong>Customers met</strong>: The customer row previews collection characters and shows progress out of 13 customers.</li><li><strong>Chef alarm sounds</strong>: Premium users can open Chef Alarm from Profile to preview and choose reminder sounds.</li></ul>
+          </noscript>
         </div>
         <div class="feature-card image-card profile-phone">
           <img src="assets/screenshots/my-profile.webp" alt="My Profile screen showing Itadaki Task stats" />
@@ -324,7 +367,7 @@
         </div>
       </section>
 
-      <section class="section notifications" aria-labelledby="notifications-title">
+      <section id="reminder-train" class="section notifications" aria-labelledby="notifications-title">
         <div class="section-heading">
           <p class="eyebrow">Reminders</p>
           <h2 id="notifications-title">Notifications and permission</h2>
@@ -334,26 +377,85 @@
             enabled in Settings.
           </p>
         </div>
-        <div class="support-list">
-          <article>
-            <h3>Enable notifications</h3>
-            <p>Open iPhone Settings, choose Notifications, select Itadaki Task, and turn on Allow Notifications.</p>
-          </article>
-          <article>
-            <h3>Reminder timing</h3>
-            <p>
+        <div class="express-station">
+          <svg class="express-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <symbol id="express-bell" viewBox="0 0 24 24"><path d="M5 17h14l-2-3v-3a5 5 0 0 0-10 0v3zM10 20h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+            <symbol id="express-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+            <symbol id="express-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+            <symbol id="express-music" viewBox="0 0 24 24"><path d="M9 18V6l11-2v12M9 18c0 3-6 3-6 0s6-4 6 0Zm11-2c0 3-6 3-6 0s6-4 6 0Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+          </svg>
+          <div class="express-station-head">
+            <div class="express-station-sign"><span lang="ja">いただき特急</span><b> ITADAKI EXPRESS</b></div>
+            <p>Four little reminders, delivered to your seat.</p>
+          </div>
+          <div class="express-scroll" tabindex="0" aria-label="Itadaki Express reminder train">
+            <div class="express-track">
+              <div class="express-engine" aria-hidden="true">
+                <svg viewBox="0 0 144 240" xmlns="http://www.w3.org/2000/svg" role="presentation">
+                  <defs>
+                    <linearGradient id="express-engine-body" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fffdf2"/><stop offset=".56" stop-color="#fce4b6"/><stop offset="1" stop-color="#d8ab6f"/></linearGradient>
+                    <linearGradient id="express-engine-glass" x2="0" y2="1"><stop stop-color="#5f8e98"/><stop offset="1" stop-color="#203842"/></linearGradient>
+                    <linearGradient id="express-engine-stripe" x2="0" y2="1"><stop stop-color="#f97f51"/><stop offset="1" stop-color="#a63727"/></linearGradient>
+                  </defs>
+                  <path d="M140 31H97Q80 31 63 55L20 126Q4 152 3 170L3 186Q4 196 17 200L140 200Z" fill="url(#express-engine-body)" stroke="#e8bf82" stroke-width="2.5"/>
+                  <path d="M140 111H47L20 151Q10 166 9 176H140Z" fill="url(#express-engine-stripe)"/>
+                  <path d="M140 45H103Q89 45 76 65L53 104H140Z" fill="url(#express-engine-glass)" stroke="#f8e4ba" stroke-width="3"/>
+                  <path d="M76 73 64 94h56" fill="none" stroke="#c0e6e6" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M25 158q-9 12-9 23" stroke="#fff4c7" stroke-width="7" stroke-linecap="round"/>
+                  <path d="M11 188H140" stroke="#7f3928" stroke-width="3"/>
+                  <circle cx="59" cy="206" r="10" fill="#231b18" stroke="#69605a" stroke-width="3"/><circle cx="115" cy="206" r="10" fill="#231b18" stroke="#69605a" stroke-width="3"/>
+                  <circle cx="99" cy="143" r="19" fill="#f9e1b4" stroke="#8b3522" stroke-width="2"/>
+                  <path d="M88 137q11-13 22 0L111 148q-12 5-24-1z" fill="#f28a49"/><path d="M88 141q10 4 22-1" fill="none" stroke="#ffdab0" stroke-width="2"/>
+                  <circle cx="94" cy="148" r="1.7" fill="#482719"/><circle cx="104" cy="148" r="1.7" fill="#482719"/><path d="M97 150q2 2 4 0" fill="none" stroke="#482719" stroke-width="1.5" stroke-linecap="round"/>
+                  <text x="100" y="175" fill="#fff2d6" text-anchor="middle" font-size="9" font-weight="900" font-family="sans-serif">ITADAKI</text>
+                </svg>
+              </div>
+              <article class="sushi-express-car">
+                <div class="express-car-roof"><span lang="ja">お知らせ</span><span class="express-car-number">01</span></div>
+                <div class="express-window">
+                  <div class="express-window-title"><svg class="express-symbol" aria-hidden="true"><use href="#express-bell"></use></svg><h3>Enable notifications</h3></div>
+                  <p>Open iPhone Settings, choose Notifications, select Itadaki Task, and turn on Allow Notifications.</p>
+                </div>
+                <div class="express-car-skirt" aria-hidden="true"><span>ITADAKI EXPRESS</span><i></i><i></i></div>
+                <div class="express-wheels" aria-hidden="true"><span></span><span></span></div>
+              </article>
+              <article class="sushi-express-car">
+                <div class="express-car-roof"><span lang="ja">時間</span><span class="express-car-number">02</span></div>
+                <div class="express-window">
+                  <div class="express-window-title"><svg class="express-symbol" aria-hidden="true"><use href="#express-clock"></use></svg><h3>Reminder timing</h3></div>
+                  <p>
               One-time tasks remind at their exact date and time if that time is in the future. Daily,
               weekday, and weekend reminders repeat at the selected time.
             </p>
-          </article>
-          <article>
-            <h3>Completed tasks</h3>
-            <p>When you complete a task, its pending reminder is canceled so Chef does not remind you about finished work.</p>
-          </article>
-          <article>
-            <h3>Chef alarm sounds</h3>
-            <p>Premium users can pick a Chef Alarm sound from the Profile screen for task reminders.</p>
-          </article>
+                </div>
+                <div class="express-car-skirt" aria-hidden="true"><span>ITADAKI EXPRESS</span><i></i><i></i></div>
+                <div class="express-wheels" aria-hidden="true"><span></span><span></span></div>
+              </article>
+              <article class="sushi-express-car">
+                <div class="express-car-roof"><span lang="ja">完了</span><span class="express-car-number">03</span></div>
+                <div class="express-window">
+                  <div class="express-window-title"><svg class="express-symbol" aria-hidden="true"><use href="#express-check"></use></svg><h3>Completed tasks</h3></div>
+                  <p>When you complete a task, its pending reminder is canceled so Chef does not remind you about finished work.</p>
+                </div>
+                <div class="express-car-skirt" aria-hidden="true"><span>ITADAKI EXPRESS</span><i></i><i></i></div>
+                <div class="express-wheels" aria-hidden="true"><span></span><span></span></div>
+              </article>
+              <article class="sushi-express-car">
+                <div class="express-car-roof"><span lang="ja">シェフ</span><span class="express-car-number">04</span></div>
+                <div class="express-window">
+                  <div class="express-window-title"><svg class="express-symbol" aria-hidden="true"><use href="#express-music"></use></svg><h3>Chef alarm sounds</h3></div>
+                  <p>Premium users can pick a Chef Alarm sound from the Profile screen for task reminders.</p>
+                </div>
+                <div class="express-car-skirt" aria-hidden="true"><span>ITADAKI EXPRESS</span><i></i><i></i></div>
+                <div class="express-wheels" aria-hidden="true"><span></span><span></span></div>
+              </article>
+            </div>
+          </div>
+          <div class="express-controls" aria-label="Train navigation">
+            <button class="express-back" type="button" aria-label="Previous train cars">Previous</button>
+            <span>Swipe or scroll to follow the train.</span>
+            <button class="express-next" type="button" aria-label="Next train cars">Next</button>
+          </div>
         </div>
       </section>
 
@@ -449,7 +551,7 @@
           <p class="eyebrow">Legal</p>
           <h2 id="legal-title">Privacy Policy and Terms of Use</h2>
           <p>
-            These pages are intentionally reserved for the legal documents we will create separately.
+            Read the privacy policy and terms of use for Itadaki Task.
           </p>
         </div>
         <div class="legal-grid">
