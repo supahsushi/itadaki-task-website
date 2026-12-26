@@ -1142,3 +1142,12 @@ figcaption {
 .counter-site .order-ticket[aria-pressed=true] .sample-character {opacity:0;transform:scale(.65);}
 .counter-site .order-ticket[aria-pressed=true] .sample-character-plate {height:86px;background:radial-gradient(ellipse 37px 24px at center,#31594b 0 73%,#9ca98a 74% 79%,#1f4137 80% 89%,transparent 92%);}
 @media(max-width:700px){.counter-site .order-ticket .sample-character-plate,.counter-site .order-ticket[aria-pressed=true] .sample-character-plate {width:66px;height:66px;}.counter-site .sample-character{max-width:66px;width:66px;}.counter-site .order-ticket[aria-pressed=true] .sample-character-plate{background:radial-gradient(ellipse 29px 19px at center,#31594b 0 73%,#9ca98a 74% 79%,#1f4137 80% 89%,transparent 92%);}}
+
+/* A unique cast for the entire kaiten menu, using three distinct sprite sheets. */
+.sprite-tai,.sprite-hamachi,.sprite-hirame,.sprite-saba,.sprite-aji,.sprite-otoro,.sprite-unagi,.sprite-hotate,.sprite-ika,.sprite-tako,.sprite-hokkigai,.sprite-kani {background-image:url("assets/champloo-seafood.webp?v=champloo-3");background-size:400% 300%;}
+.sprite-tai{background-position:0 0;}.sprite-hamachi{background-position:33.333333% 0;}.sprite-hirame{background-position:66.666667% 0;}.sprite-saba{background-position:100% 0;}
+.sprite-aji{background-position:0 50%;}.sprite-otoro{background-position:33.333333% 50%;}.sprite-unagi{background-position:66.666667% 50%;}.sprite-hotate{background-position:100% 50%;}
+.sprite-ika{background-position:0 100%;}.sprite-tako{background-position:33.333333% 100%;}.sprite-hokkigai{background-position:66.666667% 100%;}.sprite-kani{background-position:100% 100%;}
+.sprite-kappa,.sprite-natto,.sprite-negitoro,.sprite-avocado,.sprite-wagyu,.sprite-temari,.sprite-lobster,.sprite-wakame {background-image:url("assets/champloo-specials.webp?v=champloo-3");background-size:400% 200%;}
+.sprite-kappa{background-position:0 0;}.sprite-natto{background-position:33.333333% 0;}.sprite-negitoro{background-position:66.666667% 0;}.sprite-avocado{background-position:100% 0;}
+.sprite-wagyu{background-position:0 100%;}.sprite-temari{background-position:33.333333% 100%;}.sprite-lobster{background-position:66.666667% 100%;}.sprite-wakame{background-position:100% 100%;}
