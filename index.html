@@ -9,7 +9,7 @@
       content="Tutorials, support, and FAQs for Itadaki Task, the cute sushi-themed to-do list for iPhone."
     />
     <link rel="icon" href="assets/icons/app-icon.png" />
-    <link rel="stylesheet" href="styles.css?v=kaiten-1" />
+    <link rel="stylesheet" href="styles.css?v=champloo-2" />
   </head>
   <body class="counter-site">
     <header class="site-header">
@@ -59,9 +59,9 @@
           <div class="tasting-tally" aria-live="polite"><strong id="tasting-count">0</strong> / 3 sushi eaten <span id="chef-encouragement">Ready when you are!</span></div>
         </div>
         <div class="order-tray">
-          <button type="button" class="order-ticket" data-sushi="salmon" aria-pressed="false"><span class="sushi-dish"><span class="nigiri salmon"><i></i></span></span><span class="ticket-copy"><b>Drink water</b><small>Salmon · sample order</small></span><span class="ticket-check" aria-hidden="true"></span></button>
-          <button type="button" class="order-ticket" data-sushi="tamago" aria-pressed="false"><span class="sushi-dish"><span class="nigiri tamago"><i></i></span></span><span class="ticket-copy"><b>Reply to email</b><small>Tamago · sample order</small></span><span class="ticket-check" aria-hidden="true"></span></button>
-          <button type="button" class="order-ticket" data-sushi="tuna" aria-pressed="false"><span class="sushi-dish"><span class="nigiri tuna"><i></i></span></span><span class="ticket-copy"><b>Take a little walk</b><small>Tuna · sample order</small></span><span class="ticket-check" aria-hidden="true"></span></button>
+          <button type="button" class="order-ticket" data-sushi="salmon" aria-pressed="false"><span class="sushi-dish sample-character-plate" aria-hidden="true"><span class="conveyor-dish sample-character sprite-salmon"></span></span><span class="ticket-copy"><b>Drink water</b><small>Salmon · sample order</small></span><span class="ticket-check" aria-hidden="true"></span></button>
+          <button type="button" class="order-ticket" data-sushi="tamago" aria-pressed="false"><span class="sushi-dish sample-character-plate" aria-hidden="true"><span class="conveyor-dish sample-character sprite-tamago"></span></span><span class="ticket-copy"><b>Reply to email</b><small>Tamago · sample order</small></span><span class="ticket-check" aria-hidden="true"></span></button>
+          <button type="button" class="order-ticket" data-sushi="tuna" aria-pressed="false"><span class="sushi-dish sample-character-plate" aria-hidden="true"><span class="conveyor-dish sample-character sprite-tuna"></span></span><span class="ticket-copy"><b>Take a little walk</b><small>Tuna · sample order</small></span><span class="ticket-check" aria-hidden="true"></span></button>
           <button class="reset-tasting" type="button">Start a fresh plate</button>
         </div>
       </section>
@@ -112,19 +112,34 @@
             streak and achievement progress.
           </p>
         </div>
-        <div class="feature-grid compact">
-          <article class="feature-card cream">
-            <h3>Task system</h3>
-            <p>Open orders are sorted by due date and time, so the next bite is easy to spot.</p>
-          </article>
-          <article class="feature-card cream">
-            <h3>Sushi count</h3>
-            <p>Each completed order adds one sushi, up to the daily 10-sushi meal limit.</p>
-          </article>
-          <article class="feature-card cream">
-            <h3>Rewards</h3>
-            <p>Totals, streaks, and categories feed achievements, and some achievements introduce collection customers.</p>
-          </article>
+        <div class="sushi-conveyor" data-conveyor="works">
+          <div class="conveyor-header">
+            <p class="conveyor-sign"><span lang="ja">仕組み</span><b>HOW IT WORKS</b></p>
+            <p class="conveyor-blurb">Choose a plate to see how your progress works.</p>
+          </div>
+          <div class="conveyor-scroll" tabindex="0" aria-label="HOW IT WORKS sushi belt">
+            <div class="conveyor-track" style="--plate-count:3" role="group" aria-label="HOW IT WORKS">
+              <button class="conveyor-plate" type="button" data-detail-title="Task system" data-detail-copy="Open orders are sorted by due date and time, so the next bite is easy to spot." aria-pressed="true" aria-controls="works-conveyor-explanation">
+                <span class="conveyor-dish sprite-ikura" aria-hidden="true"></span>
+                <span class="conveyor-label">Task system</span>
+              </button>
+              <button class="conveyor-plate" type="button" data-detail-title="Sushi count" data-detail-copy="Each completed order adds one sushi, up to the daily 10-sushi meal limit." aria-pressed="false" aria-controls="works-conveyor-explanation">
+                <span class="conveyor-dish sprite-salmon" aria-hidden="true"></span>
+                <span class="conveyor-label">Sushi count</span>
+              </button>
+              <button class="conveyor-plate" type="button" data-detail-title="Rewards" data-detail-copy="Totals, streaks, and categories feed achievements, and some achievements introduce collection customers." aria-pressed="false" aria-controls="works-conveyor-explanation">
+                <span class="conveyor-dish sprite-tuna" aria-hidden="true"></span>
+                <span class="conveyor-label">Rewards</span>
+              </button>
+            </div>
+          </div>
+          <div class="conveyor-controls" aria-label="Conveyor belt navigation">
+            <button type="button" class="conveyor-back">Previous</button><span>Swipe along the sushi belt.</span><button type="button" class="conveyor-next">Next</button>
+          </div>
+          <div class="conveyor-explanation" id="works-conveyor-explanation" aria-live="polite" aria-atomic="true">
+            <h3>Task system</h3><p>Open orders are sorted by due date and time, so the next bite is easy to spot.</p>
+          </div>
+          <noscript><ul><li><strong>Task system</strong>: Open orders are sorted by due date and time, so the next bite is easy to spot.</li><li><strong>Sushi count</strong>: Each completed order adds one sushi, up to the daily 10-sushi meal limit.</li><li><strong>Rewards</strong>: Totals, streaks, and categories feed achievements, and some achievements introduce collection customers.</li></ul></noscript>
         </div>
       </section>
 
@@ -137,27 +152,38 @@
             you write the task, set the date and time, and choose a repeat option.
           </p>
         </div>
-        <div class="steps-grid">
-          <article class="step-card">
-            <span>1</span>
-            <h3>Name the task</h3>
-            <p>Enter up to 60 characters, such as Call Mom, Buy groceries, or Pay rent.</p>
-          </article>
-          <article class="step-card">
-            <span>2</span>
-            <h3>Set date and time</h3>
-            <p>Use the date picker and time picker. The default time changes with the daypart.</p>
-          </article>
-          <article class="step-card">
-            <span>3</span>
-            <h3>Choose repeat and category</h3>
-            <p>Choose None, Daily, Weekdays, Weekends, or Tomorrow, then use Category to group the task by focus, health, fun, self-care, learning, productivity, healthy eating, fitness, social, or other.</p>
-          </article>
-          <article class="step-card">
-            <span>4</span>
-            <h3>Save the order</h3>
-            <p>Tap Add Task. With Premium, the app schedules a reminder when notifications are allowed.</p>
-          </article>
+        <div class="sushi-conveyor" data-conveyor="create">
+          <div class="conveyor-header">
+            <p class="conveyor-sign"><span lang="ja">注文ガイド</span><b>ORDER GUIDE</b></p>
+            <p class="conveyor-blurb">Tap a plate to follow the four steps.</p>
+          </div>
+          <div class="conveyor-scroll" tabindex="0" aria-label="ORDER GUIDE sushi belt">
+            <div class="conveyor-track" style="--plate-count:4" role="group" aria-label="ORDER GUIDE">
+              <button class="conveyor-plate" type="button" data-detail-title="1. Name the task" data-detail-copy="Enter up to 60 characters, such as Call Mom, Buy groceries, or Pay rent." aria-pressed="true" aria-controls="create-conveyor-explanation">
+                <span class="conveyor-dish sprite-tamago" aria-hidden="true"></span>
+                <span class="conveyor-label">1. Name the task</span>
+              </button>
+              <button class="conveyor-plate" type="button" data-detail-title="2. Set date and time" data-detail-copy="Use the date picker and time picker. The default time changes with the daypart." aria-pressed="false" aria-controls="create-conveyor-explanation">
+                <span class="conveyor-dish sprite-uni" aria-hidden="true"></span>
+                <span class="conveyor-label">2. Date &amp; time</span>
+              </button>
+              <button class="conveyor-plate" type="button" data-detail-title="3. Choose repeat and category" data-detail-copy="Choose None, Daily, Weekdays, Weekends, or Tomorrow, then use Category to group the task by focus, health, fun, self-care, learning, productivity, healthy eating, fitness, social, or other." aria-pressed="false" aria-controls="create-conveyor-explanation">
+                <span class="conveyor-dish sprite-maki" aria-hidden="true"></span>
+                <span class="conveyor-label">3. Repeat &amp; category</span>
+              </button>
+              <button class="conveyor-plate" type="button" data-detail-title="4. Save the order" data-detail-copy="Tap Add Task. With Premium, the app schedules a reminder when notifications are allowed." aria-pressed="false" aria-controls="create-conveyor-explanation">
+                <span class="conveyor-dish sprite-ebi" aria-hidden="true"></span>
+                <span class="conveyor-label">4. Save the order</span>
+              </button>
+            </div>
+          </div>
+          <div class="conveyor-controls" aria-label="Conveyor belt navigation">
+            <button type="button" class="conveyor-back">Previous</button><span>Swipe along the sushi belt.</span><button type="button" class="conveyor-next">Next</button>
+          </div>
+          <div class="conveyor-explanation" id="create-conveyor-explanation" aria-live="polite" aria-atomic="true">
+            <h3>1. Name the task</h3><p>Enter up to 60 characters, such as Call Mom, Buy groceries, or Pay rent.</p>
+          </div>
+          <noscript><ul><li><strong>Name the task</strong>: Enter up to 60 characters, such as Call Mom, Buy groceries, or Pay rent.</li><li><strong>Set date and time</strong>: Use the date picker and time picker. The default time changes with the daypart.</li><li><strong>Choose repeat and category</strong>: Choose None, Daily, Weekdays, Weekends, or Tomorrow, then use Category to group the task by focus, health, fun, self-care, learning, productivity, healthy eating, fitness, social, or other.</li><li><strong>Save the order</strong>: Tap Add Task. With Premium, the app schedules a reminder when notifications are allowed.</li></ul></noscript>
         </div>
         <figure class="wide-shot">
           <img src="assets/screenshots/add-a-task.webp" alt="Add a Task screen with category button" />
@@ -512,6 +538,6 @@
       </nav>
     </footer>
 
-    <script src="script.js?v=kaiten-1"></script>
+    <script src="script.js?v=champloo-2"></script>
   </body>
 </html>

@@ -1112,7 +1112,7 @@ figcaption {
 .conveyor-track::before{top:1px;}.conveyor-track::after{bottom:1px;}
 .conveyor-plate {appearance:none;background:none;border:0;padding:4px 3px 0;min-width:0;color:#fff3dd;display:flex;align-items:center;flex-direction:column;gap:9px;cursor:pointer;scroll-snap-align:start;font:inherit;transition:transform .18s;position:relative;}
 .conveyor-plate:hover {transform:translateY(-3px);}
-.conveyor-dish {display:block;width:100%;max-width:158px;aspect-ratio:1/1;background-image:url("assets/conveyor-sushi.webp?v=kaiten-1");background-size:400% 200%;background-repeat:no-repeat;filter:drop-shadow(0 6px 4px #100a0780);transition:filter .18s,transform .18s;flex:none;}
+.conveyor-dish {display:block;width:100%;max-width:158px;aspect-ratio:1/1;background-image:url("assets/champloo-sushi.webp?v=champloo-2");background-size:400% 200%;background-repeat:no-repeat;filter:drop-shadow(0 6px 4px #100a0780);transition:filter .18s,transform .18s;flex:none;}
 .sprite-salmon{background-position:0 0;}.sprite-ikura{background-position:33.333333% 0;}.sprite-tamago{background-position:66.666667% 0;}.sprite-tuna{background-position:100% 0;}
 .sprite-ebi{background-position:0 100%;}.sprite-maki{background-position:33.333333% 100%;}.sprite-inari{background-position:66.666667% 100%;}.sprite-uni{background-position:100% 100%;}
 .conveyor-plate[aria-pressed=true] .conveyor-dish {filter:drop-shadow(0 0 4px #ffcc59) drop-shadow(0 5px 5px #220d04bb);transform:translateY(-2px);}
@@ -1132,3 +1132,13 @@ figcaption {
 .counter-site .profile-layout .profile-phone {justify-self:end;width:min(100%,310px);}
 .counter-site .profile-layout .profile-alarm-card {justify-self:start;width:min(100%,310px);max-width:none;}
 @media(max-width:700px) {.sushi-conveyor {padding:12px 10px 10px;}.conveyor-header{display:block;}.conveyor-sign{display:inline-flex;}.conveyor-blurb{margin-top:10px!important;}.conveyor-track{grid-template-columns:repeat(var(--plate-count),minmax(123px,1fr));min-width:calc(var(--plate-count)*123px + (var(--plate-count) - 1)*10px + 38px);padding:8px 12px 17px;}.conveyor-plate{gap:10px;}.conveyor-label{font-size:.84rem;}.counter-site .profile-layout{grid-template-columns:1fr;}.counter-site .profile-layout .profile-phone,.counter-site .profile-layout .profile-alarm-card{justify-self:center;}}
+
+/* The playful Sushi Champloo crew now serves every part of the guide. */
+.conveyor-plate {gap:13px;}
+.conveyor-dish {max-width:148px;}
+[data-conveyor="works"] .conveyor-dish,[data-conveyor="create"] .conveyor-dish,[data-conveyor="reminders"] .conveyor-dish {max-width:168px;}
+.counter-site .order-ticket .sample-character-plate {width:86px;height:86px;background:none;box-shadow:none;transition:background .2s;}
+.counter-site .sample-character {max-width:86px;width:86px;filter:drop-shadow(0 3px 3px #28190845);transition:opacity .22s,transform .22s;}
+.counter-site .order-ticket[aria-pressed=true] .sample-character {opacity:0;transform:scale(.65);}
+.counter-site .order-ticket[aria-pressed=true] .sample-character-plate {height:86px;background:radial-gradient(ellipse 37px 24px at center,#31594b 0 73%,#9ca98a 74% 79%,#1f4137 80% 89%,transparent 92%);}
+@media(max-width:700px){.counter-site .order-ticket .sample-character-plate,.counter-site .order-ticket[aria-pressed=true] .sample-character-plate {width:66px;height:66px;}.counter-site .sample-character{max-width:66px;width:66px;}.counter-site .order-ticket[aria-pressed=true] .sample-character-plate{background:radial-gradient(ellipse 29px 19px at center,#31594b 0 73%,#9ca98a 74% 79%,#1f4137 80% 89%,transparent 92%);}}
