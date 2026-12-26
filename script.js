@@ -37,23 +37,23 @@ function updateTasting() {
 tickets.forEach(t=>t.addEventListener("click",()=>{t.setAttribute("aria-pressed",String(t.getAttribute("aria-pressed")!=="true"));updateTasting();}));
 document.querySelector(".reset-tasting")?.addEventListener("click",()=>{tickets.forEach(t=>t.setAttribute("aria-pressed","false"));updateTasting();});
 
-// Profile details stay in one readable panel instead of seven large cards.
-const profileSushi = Array.from(document.querySelectorAll(".profile-sushi-button"));
-const profileExplanation = document.querySelector("#profile-sushi-explanation");
-profileSushi.forEach(button=>button.addEventListener("click",()=>{
-  profileSushi.forEach(item=>item.setAttribute("aria-pressed",String(item===button)));
-  profileExplanation.querySelector("h3").textContent=button.dataset.profileTitle;
-  profileExplanation.querySelector("p").textContent=button.dataset.profileCopy;
-}));
 
-// The full train fits on desktop; on smaller screens, let the visitor call each car.
-const expressScroll = document.querySelector(".express-scroll");
-const expressionStep = ()=>expressScroll?.querySelector(".sushi-express-car")?.getBoundingClientRect().width + 9 || 229;
-document.querySelector(".express-back")?.addEventListener("click",()=>expressScroll?.scrollBy({left:-expressionStep(),behavior:"smooth"}));
-document.querySelector(".express-next")?.addEventListener("click",()=>expressScroll?.scrollBy({left:expressionStep(),behavior:"smooth"}));
-
-const profileTrain = document.querySelector(".profile-express-scroll");
-const profileTrainStep = ()=> (profileTrain?.querySelector(".profile-sushi-button")?.getBoundingClientRect().width ?? 115) + 9;
-const trainMotion = ()=>window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
-document.querySelector(".profile-express-back")?.addEventListener("click",()=>profileTrain?.scrollBy({left:-profileTrainStep(),behavior:trainMotion()}));
-document.querySelector(".profile-express-next")?.addEventListener("click",()=>profileTrain?.scrollBy({left:profileTrainStep(),behavior:trainMotion()}));
+// Independent, accessible sushi conveyor selectors. Each belt has its own detail panel.
+for (const belt of document.querySelectorAll(".sushi-conveyor")) {
+  const plates = Array.from(belt.querySelectorAll(".conveyor-plate"));
+  const detail = belt.querySelector(".conveyor-explanation");
+  const scroll = belt.querySelector(".conveyor-scroll");
+  const step = ()=> (plates[0]?.getBoundingClientRect().width ?? 140) + 10;
+  const motion = ()=>window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  plates.forEach(plate=>plate.addEventListener("click",()=>{
+    plates.forEach(item=>item.setAttribute("aria-pressed",String(item===plate)));
+    detail.querySelector("h3").textContent=plate.dataset.detailTitle;
+    detail.querySelector("p").textContent=plate.dataset.detailCopy;
+  }));
+  belt.querySelector(".conveyor-back")?.addEventListener("click",()=>scroll.scrollBy({left:-step(),behavior:motion()}));
+  belt.querySelector(".conveyor-next")?.addEventListener("click",()=>scroll.scrollBy({left:step(),behavior:motion()}));
+  const controls=belt.querySelector(".conveyor-controls");
+  const update=()=>{const overflow=scroll.scrollWidth>scroll.clientWidth+3; controls.hidden=!overflow;};
+  new ResizeObserver(update).observe(scroll);
+  update();
+}

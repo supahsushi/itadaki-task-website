@@ -1098,101 +1098,37 @@ figcaption {
 }
 @media(prefers-reduced-motion:reduce) {html {scroll-behavior:auto;} * {transition:none!important;}}
 
-/* Compact sushi menu for profile details: the rice pieces themselves are buttons. */
-.counter-site .sushi-menu-hint {font-size:.9rem;color:#ffd7a0;font-weight:700;margin:22px 0 6px;}
-.counter-site .profile-stat-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 8px;margin-top:10px;align-items:start;}
-.profile-sushi-button {appearance:none;position:relative;border:0;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:3px;padding:6px 2px 7px;color:#fff2da;font:inherit;cursor:pointer;min-width:0;min-height:96px;border-radius:16px;transition:transform .17s,background .17s;}
-.profile-sushi-button:hover {transform:translateY(-3px);}
-.profile-sushi-button[aria-pressed="true"] {background:#f6c47720;box-shadow:inset 0 0 0 1px #f5c77c91;}
-.profile-sushi-button[aria-pressed="true"] .profile-sushi-label {color:#ffdc9b;}
-.profile-sushi-label {display:block;font-size:.86rem;font-weight:850;text-align:center;line-height:1.25;overflow-wrap:normal;}
-.profile-sushi-plate {display:grid;place-items:center;width:79px;height:58px;position:relative;background:radial-gradient(ellipse at 50% 40%,#416659 0 52%,#b6afa0 53% 58%,#31574b 60% 68%,#78907b 69% 73%,#294b3d 75%);border-radius:50%;box-shadow:0 5px 0 #142f28,0 8px 9px #19090080;flex:none;}
-.profile-sushi-button[aria-pressed="true"] .profile-sushi-plate {outline:2px solid #ffce7a;outline-offset:3px;}
-.profile-sushi-shape {display:block;position:relative;width:60px;height:45px;transform:translateY(-5px);filter:drop-shadow(0 3px 2px #12281f90);}
-.profile-sushi-shape .rice {position:absolute;left:3px;right:3px;top:13px;bottom:1px;background:radial-gradient(ellipse at 28% 20%,#fffdf4 0 28%,transparent 31%) 0 0/8px 8px,radial-gradient(ellipse at 80% 70%,#eee0c8 0 20%,transparent 25%) 0 0/8px 9px,linear-gradient(#fff9e9,#dfcca8);border-radius:45% 45% 39% 39%;box-shadow:inset 0 -5px 5px #a7896266;}
-.profile-sushi-shape .topping {position:absolute;inset:1px 0 19px;border-radius:45% 45% 26% 26%;background:repeating-linear-gradient(128deg,#ee8d4d 0 9px,#ffe1b2 10px 12px,#e8783c 13px 16px);box-shadow:inset 0 4px 3px #fff1b26b,inset 0 -4px 4px #9b461e45,0 2px 2px #3a140a4a;}
-.profile-sushi-shape .face {position:absolute;left:17px;right:17px;bottom:7px;height:9px;}
-.profile-sushi-shape .face i {position:absolute;top:0;left:1px;width:5px;height:4px;border:1.6px solid #4a251b;border-bottom:0;border-radius:9px 9px 0 0;}
-.profile-sushi-shape .face i:nth-child(2){left:auto;right:1px;}
-.profile-sushi-shape .face b {position:absolute;top:3px;left:50%;width:6px;height:4px;border:1.5px solid #4a251b;border-top:none;border-radius:0 0 7px 7px;transform:translateX(-50%);}
-.profile-sushi-shape .face::before,.profile-sushi-shape .face::after {content:"";position:absolute;top:5px;left:-5px;width:6px;height:4px;background:#e78777;border-radius:50%;opacity:.85;}
-.profile-sushi-shape .face::after {left:auto;right:-5px;}
-.profile-sushi-shape.tuna .topping {background:linear-gradient(155deg,#ffb1a7,#d74a4e 55%,#9c272e);box-shadow:inset 0 3px 3px #ffcec080;}
-.profile-sushi-shape.tamago .topping {background:linear-gradient(90deg,#ffe078 0 36%,#263d33 37% 57%,#ffe078 58%),linear-gradient(#fff2a1,#d58a24);}
-.profile-sushi-shape.tamago .topping::before {content:"";position:absolute;inset:1px 0;background:repeating-linear-gradient(0deg,#b16e241a 0 2px,transparent 3px 6px);border-radius:inherit;}
-.profile-sushi-shape.ebi .topping {background:repeating-linear-gradient(100deg,#f8b59a 0 6px,#fff2dc 7px 13px,#e99678 14px 19px);border-radius:45% 45% 28% 21%;}
-.profile-sushi-shape.ebi .topping::after {content:"";position:absolute;top:1px;right:-5px;width:12px;height:15px;background:linear-gradient(120deg,#fda982,#da5e49);clip-path:polygon(0 25%,100% 0,75% 50%,100% 100%,0 75%);}
-.profile-sushi-shape.ikura,.profile-sushi-shape.maki {width:48px;height:46px;}
-.profile-sushi-shape.ikura .rice,.profile-sushi-shape.maki .rice {left:2px;right:2px;top:13px;bottom:0;background:repeating-linear-gradient(100deg,#23352f 0 5px,#31443a 6px 8px);border-radius:8px 8px 12px 12px;box-shadow:inset 0 -5px 5px #101d1188;}
-.profile-sushi-shape.ikura .topping {inset:2px 0 22px;background:radial-gradient(circle at 40% 25%,#ffdd7d 0 11%,#fd932a 14% 40%,#ae3c15 48%,transparent 52%) 0 0/12px 12px,#ed6d16;border-radius:50%;box-shadow:0 2px 2px #6a240f;}
-.profile-sushi-shape.maki .topping {inset:2px 1px 22px;background:radial-gradient(ellipse at 50% 50%,#f58e52 0 28%,#e3b568 30% 35%,#82aa65 36% 44%,#fff7df 45% 74%,#283f32 76%);border-radius:50%;border:2px solid #27392e;}
-.profile-sushi-shape.ikura .face,.profile-sushi-shape.maki .face {left:12px;right:12px;bottom:8px;}
-.profile-sushi-shape.ikura .face i,.profile-sushi-shape.maki .face i,.profile-sushi-shape.ikura .face b,.profile-sushi-shape.maki .face b {border-color:#ffe4c3;}
-.profile-sushi-shape.inari .rice {background:linear-gradient(#dca461,#bc733f);top:11px;bottom:0;border-radius:30% 30% 38% 38%;}
-.profile-sushi-shape.inari .topping {background:radial-gradient(ellipse at 20% 10%,#fffcf0 0 28%,transparent 31%) 0 0/8px 8px,linear-gradient(#fff9e9,#e9d1a8);inset:2px 4px 20px;border-radius:44%;border:3px solid #c18447;}
-.profile-sushi-explanation {margin-top:15px;padding:13px 16px;background:#fff1d6;border-left:4px solid #d5954f;border-radius:10px;box-shadow:0 4px 0 #9a633b44;color:#502e1a;min-height:90px;}
-.profile-sushi-explanation h3 {font-size:1.02rem;color:#793626;margin:0 0 5px;}
-.profile-sushi-explanation p {font-size:.96rem;line-height:1.45;color:#63452e;margin:0;}
-@media(min-width:981px) and (max-width:1170px) {.counter-site .profile-stat-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
-@media(max-width:460px) {.counter-site .profile-stat-grid{gap:9px 3px;grid-template-columns:repeat(4,minmax(0,1fr));}.profile-sushi-plate{width:65px;height:48px;}.profile-sushi-shape{transform:translateY(-4px) scale(.85);}.profile-sushi-button{min-height:86px;}.profile-sushi-label{font-size:.74rem;}}
-@media(max-width:340px) {.counter-site .profile-stat-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
 
-/* Itadaki Express: a restaurant sushi delivery train, with advice in its cars. */
-.express-station {position:relative;border-radius:20px;padding:18px 16px 10px;background:linear-gradient(180deg,#774522,#633219 65%,#4d2817);border:2px solid #c68e54;box-shadow:0 6px 0 #2c160e,0 15px 30px #20100866;}
-.express-symbols {position:absolute;width:0;height:0;overflow:hidden;}
-.express-station-head {display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin:0 0 15px;}
-.express-station-sign {display:flex;align-items:center;gap:9px;background:#fae7b9;border:1px solid #f9d394;color:#6a331f;border-radius:8px;padding:8px 13px;box-shadow:inset 0 1px 0 #fff3d8,0 3px 0 #a66b36;font-size:.85rem;letter-spacing:.055em;}
-.express-station-sign span {font-weight:800;font-size:1rem;letter-spacing:0;}
-.express-station-head p {font-size:.91rem;font-weight:650;margin:0;color:#ffe2b1;}
-.express-scroll {overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#d9a36b #482817;padding:5px 3px 9px;position:relative;}
-.express-scroll:focus-visible {outline:3px solid #ffc779;outline-offset:4px;border-radius:8px;}
-.express-track {min-width:1090px;display:grid;grid-template-columns:129px repeat(4,minmax(220px,1fr));gap:9px;align-items:stretch;position:relative;padding:0 6px 38px 2px;isolation:isolate;}
-.express-track::before {content:"";position:absolute;bottom:4px;left:0;right:0;height:35px;z-index:-1;border-radius:4px;background:linear-gradient(180deg,transparent 3px,#43504f 4px 7px,#a89b82 7px 10px,transparent 11px 23px,#43504f 24px 27px,#a89b82 27px 30px,transparent 31px),repeating-linear-gradient(90deg,#44251a 0 8px,#aa7c4f 9px 17px,#6b3b23 18px 19px,transparent 20px 33px),linear-gradient(#4c3328,#382116);box-shadow:inset 0 2px 4px #190e08,0 3px 0 #b97b43;}
-.express-engine {position:relative;align-self:end;min-width:0;height:100%;display:flex;align-items:flex-end;padding-bottom:0;}
-.express-engine svg {width:100%;height:auto;display:block;overflow:visible;filter:drop-shadow(0 3px 3px #30180b99);transform:translateY(9px);}
-.express-engine::after,.sushi-express-car:not(:last-child)::after {content:"";position:absolute;background:#50392e;border:1px solid #b49a7c;width:14px;height:10px;right:-12px;bottom:25px;border-radius:3px;z-index:-1;}
-.sushi-express-car {position:relative;display:flex;flex-direction:column;align-self:stretch;min-width:0;scroll-snap-align:start;background:linear-gradient(180deg,#fffaf0 0%,#f9e7c6 68%,#e0b17b 100%);border:2px solid #edc58d;border-radius:23px 23px 13px 13px;box-shadow:inset 0 3px 0 #fff9e6,0 5px 6px #2e180c88;padding:10px 8px 11px;color:#4a2b1d;min-height:230px;}
-.sushi-express-car:last-child {border-radius:23px 48px 13px 25px;}
-.express-car-roof {display:flex;justify-content:space-between;align-items:center;font-size:.75rem;font-weight:850;color:#8d482b;padding:0 7px 7px;}
-.express-car-roof span[lang=ja] {font-size:.83rem;}
-.express-car-number {background:#a63e2b;color:#fff4dd;border-radius:8px;padding:2px 8px;}
-.express-window {position:relative;flex:1;padding:12px 11px 13px;background:linear-gradient(180deg,#fff7e7,#fff0cf);border:2px solid #bb8a58;border-radius:12px;box-shadow:inset 0 1px 5px #c5945830;min-width:0;}
-.express-window-title {display:flex;align-items:flex-start;gap:6px;margin:0 0 9px;}
-.express-symbol {width:22px;height:22px;color:#a53928;flex:none;margin-top:1px;}
-.express-window h3 {font-size:1.02rem;line-height:1.2;color:#612c1c;margin:0;font-weight:850;}
-.express-window p {color:#563923;font-size:.94rem;line-height:1.5;margin:0;}
-.express-car-skirt {margin:9px -8px -4px;display:flex;align-items:center;gap:4px;background:linear-gradient(#e66f42,#b73d2b);color:#fff3df;padding:6px 8px;box-shadow:inset 0 2px 0 #ffbc88a0;font-size:.58rem;letter-spacing:.09em;font-weight:900;white-space:nowrap;}
-.express-car-skirt span {flex:1;}
-.express-car-skirt i {width:12px;height:3px;background:#f9d49c;border-radius:2px;}
-.express-wheels {position:absolute;bottom:-17px;left:0;right:0;display:flex;justify-content:space-around;pointer-events:none;}
-.express-wheels span {display:block;width:25px;height:25px;border-radius:50%;border:3px solid #79736b;box-shadow:0 2px 3px #1e110d;background:radial-gradient(circle,#d0b59a 0 18%,#3f3934 20% 48%,#201d1a 50%);}
-.express-controls {display:none;justify-content:space-between;gap:10px;align-items:center;padding:9px 0 2px;}
-.express-controls span {color:#ffe3b8;text-align:center;font-size:.82rem;}
-.express-controls button {background:#ffe5b5;color:#633321;border:1px solid #e5b575;border-radius:8px;padding:9px 13px;font:inherit;font-size:.84rem;font-weight:800;cursor:pointer;}
-@media(max-width:1160px) { .express-controls{display:flex;} }
-@media(max-width:700px) {.express-station{padding:12px 10px 8px;}.express-station-head{display:block}.express-station-head p {margin:12px 0 0;font-size:.84rem;}.express-station-sign{display:inline-flex;font-size:.72rem;}.express-track{grid-template-columns:92px repeat(4,220px);min-width:1030px;}.sushi-express-car{min-height:230px;}.express-controls{gap:6px;}.express-controls button{padding:9px;}.express-controls span{font-size:.75rem;}}
-
-/* A second, more compact train for the selectable Profile sushi. */
-.express-engine svg {transform:translateY(27px);}
+/* Kaiten-zushi: little 3D sushi characters sit on a tactile conveyor belt. */
+.sushi-conveyor {margin-top:22px;border:2px solid #d3985b;border-radius:25px;padding:18px 16px 12px;background:repeating-linear-gradient(2deg,#8c4b2622 0 2px,transparent 3px 18px),linear-gradient(115deg,#9d6032,#5c2f1a);box-shadow:0 6px 0 #3c1b0e,0 14px 30px #200f0880;}
+.conveyor-header {display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 15px;align-items:center;margin:0 0 14px;}
+.conveyor-sign {display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0!important;background:#ffe6b8;color:#69351e!important;border:1px solid #eab77b;border-radius:9px;padding:8px 13px;box-shadow:inset 0 1px 0 #fff8e1,0 3px 0 #a97140;font-weight:800;font-size:.87rem!important;letter-spacing:.06em;}
+.conveyor-sign span {font-size:1rem;letter-spacing:0;}
+.conveyor-blurb {font-size:.91rem!important;color:#fff0ce!important;margin:0!important;font-weight:650;}
+.conveyor-scroll {overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#d5aa71 #40271a;padding:0 0 7px;border-radius:48px;}
+.conveyor-scroll:focus-visible {outline:3px solid #ffd696;outline-offset:4px;}
+.conveyor-track {display:grid;grid-template-columns:repeat(var(--plate-count),minmax(132px,1fr));gap:10px;padding:12px 12px 18px;border:7px solid #aeaba1;border-radius:44px;position:relative;isolation:isolate;min-width:calc(var(--plate-count)*132px + (var(--plate-count) - 1)*10px + 38px);background:repeating-linear-gradient(90deg,#494341 0 27px,#211e1d 28px 30px,#6e6460 31px 33px,#3b3635 34px 42px),#3d3835;box-shadow:inset 0 0 0 2px #212322,inset 0 12px 12px #10131388,inset 0 -13px 13px #100d0c9e,0 5px 0 #453b30,0 9px 12px #32180c9c;}
+.conveyor-track::before,.conveyor-track::after {content:"";position:absolute;left:4px;right:4px;height:4px;background:linear-gradient(#f8e7c4,#a6a198,#514942);border-radius:4px;z-index:-1;pointer-events:none;}
+.conveyor-track::before{top:1px;}.conveyor-track::after{bottom:1px;}
+.conveyor-plate {appearance:none;background:none;border:0;padding:4px 3px 0;min-width:0;color:#fff3dd;display:flex;align-items:center;flex-direction:column;gap:9px;cursor:pointer;scroll-snap-align:start;font:inherit;transition:transform .18s;position:relative;}
+.conveyor-plate:hover {transform:translateY(-3px);}
+.conveyor-dish {display:block;width:100%;max-width:158px;aspect-ratio:1/1;background-image:url("assets/conveyor-sushi.webp?v=kaiten-1");background-size:400% 200%;background-repeat:no-repeat;filter:drop-shadow(0 6px 4px #100a0780);transition:filter .18s,transform .18s;flex:none;}
+.sprite-salmon{background-position:0 0;}.sprite-ikura{background-position:33.333333% 0;}.sprite-tamago{background-position:66.666667% 0;}.sprite-tuna{background-position:100% 0;}
+.sprite-ebi{background-position:0 100%;}.sprite-maki{background-position:33.333333% 100%;}.sprite-inari{background-position:66.666667% 100%;}.sprite-uni{background-position:100% 100%;}
+.conveyor-plate[aria-pressed=true] .conveyor-dish {filter:drop-shadow(0 0 4px #ffcc59) drop-shadow(0 5px 5px #220d04bb);transform:translateY(-2px);}
+.conveyor-label {display:grid;place-items:center;min-height:37px;background:linear-gradient(#fff3d6,#f0d2a5);color:#59331f;border:1px solid #ebbc7d;border-radius:11px;padding:6px 9px;font-size:.85rem;text-align:center;font-weight:850;line-height:1.25;box-shadow:0 3px 0 #93643d;white-space:normal;max-width:100%;align-self:center;}
+.conveyor-plate[aria-pressed=true] .conveyor-label {background:linear-gradient(#ffd08e,#e9a249);border-color:#ffd89c;color:#6c2514;box-shadow:0 3px 0 #905026;}
+.conveyor-plate:focus-visible {outline:3px solid #ffe5a5;outline-offset:-1px;border-radius:18px;}
+.conveyor-explanation {margin:16px 0 0;padding:14px 17px;background:#fff1d6;border-left:5px solid #d4944c;border-radius:12px;color:#513321;min-height:92px;box-shadow:0 4px 0 #42231144;}
+.conveyor-explanation h3 {color:#852f23;margin:0 0 5px;font-size:1.04rem;}
+.conveyor-explanation p {color:#5f412c;font-size:.97rem;line-height:1.5;margin:0;}
+.conveyor-controls {display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 1px 0;}
+.conveyor-controls[hidden] {display:none!important;}
+.conveyor-controls button {min-height:40px;background:#ffe5b5;color:#633321;border:1px solid #e5b575;border-radius:8px;padding:9px 13px;font:inherit;font-size:.84rem;font-weight:800;cursor:pointer;}
+.conveyor-controls span {font-size:.82rem;color:#fff0ca;text-align:center;}
 .counter-site .profile-layout {grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:30px;}
 .counter-site .profile-layout > .section-copy {grid-column:1/-1;}
 .counter-site .profile-layout > .section-copy > p:not(.eyebrow) {max-width:800px;}
 .counter-site .profile-layout .profile-phone {justify-self:end;width:min(100%,310px);}
 .counter-site .profile-layout .profile-alarm-card {justify-self:start;width:min(100%,310px);max-width:none;}
-.profile-express {margin-top:25px;}
-.counter-site .profile-stat-grid.profile-express-track {display:grid;grid-template-columns:90px repeat(7,minmax(115px,1fr));position:relative;isolation:isolate;min-width:1010px;gap:9px;margin:0;padding:0 5px 34px;align-items:stretch;}
-.profile-express-track::before {content:"";position:absolute;bottom:1px;left:0;right:0;height:31px;z-index:-1;border-radius:4px;background:linear-gradient(180deg,transparent 3px,#43504f 4px 7px,#a89b82 7px 10px,transparent 11px 20px,#43504f 21px 24px,#a89b82 24px 27px,transparent 29px),repeating-linear-gradient(90deg,#44251a 0 8px,#aa7c4f 9px 17px,#6b3b23 18px 19px,transparent 20px 33px),linear-gradient(#4c3328,#382116);}
-.profile-express-track .express-engine {height:100%;align-self:end;display:flex;align-items:flex-end;}
-.profile-express-track .express-engine svg {transform:translateY(19px);}
-.profile-express-track .profile-sushi-button {min-height:119px;position:relative;padding:8px 5px 25px;gap:3px;background:linear-gradient(180deg,#fff8e4,#f9e3bc 70%,#d7a76f);border:2px solid #ebc08a;border-radius:19px 19px 11px 11px;box-shadow:inset 0 2px 0 #fffaf0,0 4px 5px #29130988;scroll-snap-align:start;color:#562c1c;transition:background .16s;}
-.profile-express-track .profile-sushi-button:hover {transform:none;background:#fff7dd;}
-.profile-express-track .profile-sushi-button[aria-pressed=true] {background:linear-gradient(180deg,#fff9ee,#ffe8a9);box-shadow:inset 0 0 0 2px #ac3e24,0 4px 5px #29130988;}
-.profile-express-track .profile-sushi-button[aria-pressed=true] .profile-sushi-label {color:#a03c2a;}
-.profile-express-track .profile-sushi-button::before {content:"";position:absolute;bottom:4px;left:0;right:0;height:10px;background:linear-gradient(#e97a43,#b63d29);border-top:2px solid #ffb781;}
-.profile-express-track .profile-sushi-button::after {content:"";position:absolute;left:10px;right:10px;bottom:-11px;height:18px;background:radial-gradient(circle at 10px 9px,#c9b59d 0 3px,#3c3832 4px 6px,#83776c 7px 9px,transparent 10px),radial-gradient(circle at calc(100% - 10px) 9px,#c9b59d 0 3px,#3c3832 4px 6px,#83776c 7px 9px,transparent 10px);}
-.profile-express-track .profile-sushi-label {font-size:.87rem;line-height:1.2;}
-.profile-express-track .profile-sushi-plate {width:72px;height:52px;}
-.profile-express-track .profile-sushi-shape {transform:translateY(-4px) scale(.9);}
-.profile-express .express-controls {display:none;}
-@media(max-width:1110px){.profile-express .express-controls{display:flex;}}
-@media(max-width:700px){.counter-site .profile-layout {grid-template-columns:1fr;}.counter-site .profile-layout .profile-phone,.counter-site .profile-layout .profile-alarm-card{justify-self:center;}.profile-express-track .profile-sushi-label{font-size:.84rem;}.profile-express-track .profile-sushi-button{min-height:119px;}}
+@media(max-width:700px) {.sushi-conveyor {padding:12px 10px 10px;}.conveyor-header{display:block;}.conveyor-sign{display:inline-flex;}.conveyor-blurb{margin-top:10px!important;}.conveyor-track{grid-template-columns:repeat(var(--plate-count),minmax(123px,1fr));min-width:calc(var(--plate-count)*123px + (var(--plate-count) - 1)*10px + 38px);padding:8px 12px 17px;}.conveyor-plate{gap:10px;}.conveyor-label{font-size:.84rem;}.counter-site .profile-layout{grid-template-columns:1fr;}.counter-site .profile-layout .profile-phone,.counter-site .profile-layout .profile-alarm-card{justify-self:center;}}
